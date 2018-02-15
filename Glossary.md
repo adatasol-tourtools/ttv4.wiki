@@ -19,6 +19,9 @@
 <dl>
 <dt>Cancellation Protection</dt>
 <dd>See Protection.</dd>
+<dt>Coach</dt>
+<dd>Bus</dd>
+<dd>Head of a sports team, usually a group leader or trip organizer.</dd>
 <dt>CXL</dt>
 <dd>Cancel or Cancellation.</dd>
 <dd>A canceled booking or passenger.</dd>
