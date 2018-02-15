@@ -15,6 +15,8 @@
 <dl>
 <dt>Booking</dt>
 <dd>A reservation for a Tour, belonging to a Client, which has one or more <abbr title="Reservation Price Options">RPOs</abbr>, Passengers, and Payments.</dd>
+<dt>Bun In Oven</dt>
+<dd>Pregnant</dd>
 </dl>
 
 # C
@@ -111,18 +113,30 @@
 <dt>Passenger</dt>
 <dt>PAX</dt>
 <dd>A member of a Booking who is traveling on the Tour.</dd>
+<dt>PG</dt>
+<dd>Per Group</dd>
 <dt>PKG</dt>
 <dd>Package</dd>
 <dt>PO</dt>
 <dd>Price Option</dd>
 <dt>Policy Cody</dt>
 <dd>Insurance Policy Code, used to identify premiums in the Insurance table that belong to the same Insurance Policy.</dd>
+<dt>PP</dt>
+<dd>Per Person</dd>
 <dt>Price Opt</dt>
 <dd>Price Option</dd>
 <dt>Price Option</dt>
 <dd>A pricing option with a specific type, such as Single, Double, Triple, Quad, that belongs to a Package.</dd>
 <dt>Protection</dt>
 <dd>A travel cancellation refund policy, sold as an add-on to a booking, that cannot be called travel insurance for legal reasons, usually because it has not been underwritten by an actual insurance company and is being offered directly by the company selling the tour.</dd>
+<dt>Pub</dt>
+<dd>Publish</dd>
+<dt>Publish</dt>
+<dd>To publish the Price Options for a Package, making them available for Bookings.</dd>
+<dd>To publish a Package to the Res Site, making them available for Online Bookings.</dd>
+<dd>To publish a Tour to the Res Site, making them available for Public Online Bookings.</dd>
+<dt>PWD</dt>
+<dd>Premier World Discovery</dd>
 </dl>
 
 # Q
@@ -140,8 +154,12 @@
 <dt>Res</dt>
 <dd>Reservation</dd>
 <dd>The Reservation Module of TourTools®, which manages Booking, Passenger, and <abbr title="Reservation Price Option">RPO</abbr> records.</dd>
+<dt>Res Agent</dt>
+<dd>Reservation Agent</dd>
 <dt>Reservation</dt>
 <dd>See Booking</dd>
+<dt>Reservation Agent</dt>
+<dd>Staff member responsible for reservations for a particular Tour.</dd>
 <dt>Reservation Price Option</dt>
 <dd>A join record created between a Booking record and a Price Option record.</dd>
 <dt>Res Site</dt>
@@ -158,6 +176,8 @@
 <dd>Single</dd>
 <dt>SDTQ<dt>
 <dd>Single, Double, Triple, Quad Occupancy</dd>
+<dt>SGL</dt>
+<dd>Single</dd>
 <dt>Single<dt>
 <dd>Single occupancy accommodation for 1 passenger</dd>
 <dt>SNG</dt>
@@ -193,3 +213,11 @@
 <dt>TourTools® Version 3</dt>
 <dd>A FileMaker solution that has consolidated tables into between 9 and 15 files, usually including TTV3_System, TTV3_TM, TTV3_Client, TTV3_Res, TTV3_Ops, TTV3_Product, TTV3_Web, TTV3_Vendor, TTV3_Finance, TTV3_Docs, and TTV3_QB.</dd>
 </dl>
+
+# W
+
+<dl>
+<dt>Waitlist</dt>
+<dd>A waitlisted booking is a reservation for a tour without enough availability for all of the passengers on the booking.</dd>
+<dt>WL</dt>
+<dd>Waitlist</dd>
