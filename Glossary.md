@@ -118,7 +118,7 @@
 <dl>
 <dt>Res</dt>
 <dd>Reservation</dd>
-<dd>Reservation Module</dd>
+<dd>The Reservation Module of TourTools®, which manages Booking, Passenger, and <abbr title="Reservation Price Option">RPO</abbr> records.</dd>
 <dt>Reservation</dt>
 <dd>See Booking</dd>
 <dt>Reservation Price Option</dt>
