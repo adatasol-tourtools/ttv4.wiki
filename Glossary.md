@@ -29,6 +29,8 @@
 <dl>
 <dt>Direct Entry Option</dt>
 <dd>An <abbr title="Reservation Price Option">RPO</abbr> record that links to a Booking record, but does not link to a Price Option record. Used to add additional costs and fees to a Booking without creating additional Packages.</dd>
+<dt>DO</dt>
+<dd>Direct Entry Option</dd>
 <dt>Double<dt>
 <dt>DBL</dt>
 <dt>D</dt>
