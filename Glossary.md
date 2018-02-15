@@ -19,16 +19,23 @@
 # P
 
 <dl>
-<dt>Package, Pack, PKG</dt>
+<dt>Package</dt>
+<dt>Pack</dt>
+<dt>PKG</dt>
 <dd>A collection of Vendor Elements bundled together, with one or more Price Options, which belongs to a Tour.</dd>
-<dt>Price Option, Price Opt, PO, Pack Price</dt>
+<dt>Price Option</dt>
+<dt>Price Opt</dt>
+<dt>PO</dt>
+<dt>Pack Price</dt>
 <dd>A pricing option with a specific type, such as Single, Double, Triple, Quad, that belongs to a Package.</dd>
 </dl>
 
 # Q
 
 <dl>
-<dt>Quad, <abbr title="Quad">Q</abbr><dt>
+<dt>Q</dt>
+<dd>See Quad</dd>
+<dt>Quad<dt>
 <dd>Quadruple Occupancy Room for 4 Passengers</dd>
 </dl>
 
