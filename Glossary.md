@@ -33,7 +33,7 @@
 <dt>Protection</dt>
 <dt>Guest Protection</dt>
 <dt>Cancellation Protection</dt>
-<dd>A travel cancellation refund policy, sold as an add-on to a booking, that cannot be called an insurance policy for legal reasons, usually because it has not been underwritten by an actual insurance company and is being offered directly by the company selling the tour.</dd>
+<dd>A travel cancellation refund policy, sold as an add-on to a booking, that cannot be called travel insurance for legal reasons, usually because it has not been underwritten by an actual insurance company and is being offered directly by the company selling the tour.</dd>
 </dl>
 
 # Q
