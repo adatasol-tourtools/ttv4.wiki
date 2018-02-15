@@ -74,9 +74,11 @@
 # O
 
 <dl>
-<dt>Option</dt>
 <dt>OPT</dt>
-<dd>Optional. May refer to either an Optional Package or an Optional Price Option.</dd>
+<dd>Option</dd>
+<dt>Option</dt>
+<dd>Optional Package</dd>
+<dd>Optional Price Option</dd>
 <dt>Optional Package</dt>
 <dd>An add-on to a Booking.</dd>
 <dt>Optional Price Option</dt>
@@ -102,6 +104,7 @@
 <dt>Policy Cody</dt>
 <dd>Insurance Policy Code, used to identify premiums in the Insurance table that belong to the same Insurance Policy.</dd>
 <dt>Price Opt</dt>
+<dd>Price Option</dd>
 <dt>Price Option</dt>
 <dd>A pricing option with a specific type, such as Single, Double, Triple, Quad, that belongs to a Package.</dd>
 <dt>Protection</dt>
