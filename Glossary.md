@@ -2,6 +2,9 @@
 <dl>
 <dt>ACT</dt>
 <dd>American Christian Tours</dd>
+<dt>Adult</dt>
+<dt>ADU</dt>
+<dd>Adult passenger, older than 15, 16, 17, or 18, depending on the client.</dd>
 <dt>AST</dt>
 <dd>Adventure Student Travel</dd>
 <dl>
