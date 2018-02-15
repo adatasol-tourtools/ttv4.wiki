@@ -4,6 +4,18 @@
 <dd>Double Occupancy Room for 2 Passengers</dd>
 </dl>
 
+# E
+
+<dl>
+<dt>E-Office</dt>
+<dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to Client Group Leaders.</dd>
+<dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Client Group Leader Portal on the Res Site.</dd>
+<dt>EPL</dt>
+<dd>Educational Program Leader</dd>
+<dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to Staff Group Leaders.</dd>
+<dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Staff Group Leader Portal on the Res Site.</dd>
+</dl>
+
 # Q
 
 <dl>
