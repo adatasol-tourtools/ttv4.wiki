@@ -37,7 +37,9 @@
 <dt>Triple, <abbr title="Triple">T</abbr>, <abbr title="Triple">TRP</abbr><dt>
 <dd>Triple Occupancy Room for 3 Passengers</dd>
 <dt>TTV2</dt>
-<dd>TourTools ® Version 2. A FileMaker solution that was converted from FileMaker 6 to FileMaker 7, and usually consists of a large number of single-table database files.</dd>
+<dd>TourTools ® Version 2</dd>
+<dd>A FileMaker solution that was converted from FileMaker 6 to FileMaker 7, and usually consists of a large number of single-table database files.</dd>
 <dt>TTV3</dt>
-<dd>TourTools ® Version 3. A FileMaker solution that has consolidated tables into between 9 and 15 files, usually including TTV3_System, TTV3_TM, TTV3_Client, TTV3_Res, TTV3_Ops, TTV3_Product, TTV3_Web, TTV3_Vendor, TTV3_Finance, TTV3_Docs, and TTV3_QB.</dd>
+<dd>TourTools ® Version 3</dd>
+<dd>A FileMaker solution that has consolidated tables into between 9 and 15 files, usually including TTV3_System, TTV3_TM, TTV3_Client, TTV3_Res, TTV3_Ops, TTV3_Product, TTV3_Web, TTV3_Vendor, TTV3_Finance, TTV3_Docs, and TTV3_QB.</dd>
 </dl>
