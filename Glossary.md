@@ -12,8 +12,6 @@
 # B
 <dl>
 <dt>Booking</dt>
-<dt>Res</dt>
-<dt>Reservation</dt>
 <dd>A reservation for a Tour, belonging to a Client, which has one or more <abbr title="Reservation Price Options">RPOs</abbr>, Passengers, and Payments.</dd>
 </dl>
 
@@ -118,6 +116,11 @@
 # R
 
 <dl>
+<dt>Res</dt>
+<dd>Reservation</dd>
+<dd>Reservation Module</dd>
+<dt>Reservation</dt>
+<dd>See Booking</dd>
 <dt>Reservation Price Option</dt>
 <dd>A join record created between a Booking record and a Price Option record.</dd>
 <dt>Res Site</dt>
