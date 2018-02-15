@@ -16,6 +16,15 @@
 <dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Staff Group Leader Portal on the Res Site.</dd>
 </dl>
 
+# P
+
+<dl>
+<dt>Package, Pack, PKG</dt>
+<dd>A collection of Vendor Elements bundled together, with one or more Price Options, which belongs to a Tour.</dd>
+<dt>Price Option, Price Opt, PO, Pack Price</dt>
+<dd>A pricing option with a specific type, such as Single, Double, Triple, Quad, that belongs to a Package.</dd>
+</dl>
+
 # Q
 
 <dl>
