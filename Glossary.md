@@ -19,9 +19,10 @@
 
 # C
 <dl>
-<dt>Cancel</dt>
 <dt>CXL</dt>
-<dd>To cancel a booking indicates that it is no longer active.</dd>
+<dd>Cancel or Cancellation.</dd>
+<dd>A canceled booking or passenger.</dd>
+<dd>A Cancellation Protection package.</dd>
 </dl>
 
 # D
@@ -48,6 +49,13 @@
 <dt>HET</dt>
 <dd>Hemisphere Educational Travel</dd>
 <dl>
+
+# I
+<dl>
+<dt>Insurance</dt>
+<dt>INS</dt>
+<dd>Travel Insurance Cancellation Refund Policy, sold as an add-on to bookings, and underwritten by an independent insurance company. See also Protection.</dd>
+</dl>
 
 # L
 
