@@ -41,12 +41,13 @@
 # E
 <dl>
 <dt>E-Office</dt>
-<dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to Client Group Leaders.</dd>
-<dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Client Group Leader Portal on the Res Site.</dd>
-<dt>EPL</dt>
+<dd>(<abbr title="American Christian Tours">ACT</abbr>) Client Group Leader.</dd>
+<dd>(<abbr title="American Christian Tours">ACT</abbr>) Client Group Leader Portal on the Res Site.</dd>
 <dt>Educational Program Leader</dt>
-<dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to Staff Group Leaders.</dd>
-<dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Staff Group Leader Portal on the Res Site.</dd>
+<dd>(<abbr title="American Christian Tours">ACT</abbr>) Staff Group Leaders.</dd>
+<dd>(<abbr title="American Christian Tours">ACT</abbr>) Staff Group Leader Portal on the Res Site.</dd>
+<dt>EPL</dt>
+<dd>(<abbr title="American Christian Tours">ACT</abbr>) Educational Program Leader</dd>
 </dl>
 
 # G
