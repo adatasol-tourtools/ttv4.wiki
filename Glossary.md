@@ -13,6 +13,9 @@
 
 # B
 <dl>
+<dt>B</dt>
+<dt>BK</dt>
+<dd>Booking</dd>
 <dt>Booking</dt>
 <dd>A reservation for a Tour, belonging to a Client, which has one or more <abbr title="Reservation Price Options">RPOs</abbr>, Passengers, and Payments.</dd>
 <dt>Bun In Oven</dt>
