@@ -53,6 +53,18 @@
 <dd>Landmark Tours</dd>
 <dl>
 
+# O
+
+<dl>
+<dt>Option</dt>
+<dt>OPT</dt>
+<dd>Optional. May refer to either an Optional Package or an Optional Price Option.</dd>
+<dt>Optional Package</dt>
+<dd>An add-on to a Booking.</dd>
+<dt>Optional Price Option</dt>
+<dd>A pricing option type for a package, usually signifying that inventory constraints do not apply. For example, a Single Price Option is restricted to a single passenger, but an Optional Price Option can have unlimited passengers.</dd>
+</dl>
+
 # P
 
 <dl>
