@@ -33,9 +33,8 @@
 # Q
 
 <dl>
-<dt>Q</dt>
-<dd>See Quad</dd>
 <dt>Quad<dt>
+<dt>Q</dt>
 <dd>Quadruple Occupancy Room for 4 Passengers</dd>
 </dl>
 
@@ -43,7 +42,6 @@
 
 <dl>
 <dt>Res Site</dt>
-<dd>TourTools® Online Reservations Web Site</dd>
 <dt>Reservations Web Site</td>
 <dd>TourTools® Online Reservations Web Site</dd>
 <dt>RPO</dt>
@@ -56,7 +54,9 @@
 <dl>
 <dt>SDTQ<dt>
 <dd>Single, Double, Triple, Quad Occupancy</dd>
-<dt>Single, <abbr title="Single">S</abbr>, <abbr title="Single">SNG</abbr><dt>
+<dt>Single<dt>
+<dt>SNG</dt>
+<dt>S</dt>
 <dd>Single Occupancy Room for 1 Passenger</dd>
 </dl>
 
@@ -65,7 +65,9 @@
 <dl>
 <dt>TourTools® Online Reservations Web Site</dt>
 <dd>A web site that connects to the TourTools® FileMaker Solution that sells product, collects payments, and generates online reports.</dd>
-<dt>Triple, <abbr title="Triple">T</abbr>, <abbr title="Triple">TRP</abbr><dt>
+<dt>Triple<dt>
+<dt>TRP</dt>
+<dt>T</dt>
 <dd>Triple Occupancy Room for 3 Passengers</dd>
 <dt>TTV2</dt>
 <dd>TourTools® Version 2</dd>
