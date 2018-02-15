@@ -28,6 +28,10 @@
 <dt>PO</dt>
 <dt>Pack Price</dt>
 <dd>A pricing option with a specific type, such as Single, Double, Triple, Quad, that belongs to a Package.</dd>
+<dt>Protection</dt>
+<dt>Guest Protection</dt>
+<dt>Cancellation Protection</dt>
+<dd>A travel cancellation refund policy that cannot be called an Insurance policy for legal reasons, usually because it has not been underwritten by an actual insurance policy and is being offered directly by the company selling the tour.</dd>
 </dl>
 
 # Q
