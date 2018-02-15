@@ -2,8 +2,8 @@
 <dl>
 <dt>ACT</dt>
 <dd>American Christian Tours</dd>
-<dt>Adult</dt>
 <dt>ADU</dt>
+<dt>Adult</dt>
 <dd>Adult passenger, older than a certain age, which varies depending on the client.</dd>
 <dt>AST</dt>
 <dd>Adventure Student Travel</dd>
