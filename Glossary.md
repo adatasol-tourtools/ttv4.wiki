@@ -1,7 +1,9 @@
 # D
 <dl>
-<dt>Double, <abbr title="Double">D</abbr>, <abbr title="Double">DBL</abbr><dt>
-<dd>Double Occupancy Room for 2 Passengers</dd>
+<dt>Double<dt>
+<dt>DBL</dt>
+<dt>D</dt>
+<dd>Double occupancy accommodation for 2 passengers</dd>
 </dl>
 
 # E
@@ -39,7 +41,7 @@
 <dl>
 <dt>Quad<dt>
 <dt>Q</dt>
-<dd>Quadruple Occupancy Room for 4 Passengers</dd>
+<dd>Quadruple occupancy accommodation for 4 passengers</dd>
 </dl>
 
 # R
@@ -61,7 +63,7 @@
 <dt>Single<dt>
 <dt>SNG</dt>
 <dt>S</dt>
-<dd>Single Occupancy Room for 1 Passenger</dd>
+<dd>Single occupancy accommodation for 1 passenger</dd>
 </dl>
 
 # T
@@ -72,7 +74,7 @@
 <dt>Triple<dt>
 <dt>TRP</dt>
 <dt>T</dt>
-<dd>Triple Occupancy Room for 3 Passengers</dd>
+<dd>Triple occupancy accommodation for 3 passengers</dd>
 <dt>TTV2</dt>
 <dd>TourTools® Version 2</dd>
 <dd>A FileMaker solution that was converted from FileMaker 6 to FileMaker 7, and usually consists of a large number of single-table database files.</dd>
