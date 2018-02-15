@@ -1,3 +1,9 @@
+# A
+<dl>
+<dt>ACT</dt>
+<dd>American Christian Tours</dd>
+<dl>
+
 # D
 <dl>
 <dt>Double<dt>
@@ -7,16 +13,22 @@
 </dl>
 
 # E
-
 <dl>
 <dt>E-Office</dt>
 <dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to Client Group Leaders.</dd>
 <dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Client Group Leader Portal on the Res Site.</dd>
 <dt>EPL</dt>
-<dd>Educational Program Leader</dd>
+<dt>Educational Program Leader</dt>
 <dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to Staff Group Leaders.</dd>
 <dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Staff Group Leader Portal on the Res Site.</dd>
 </dl>
+
+# L
+
+<dl>
+<dt>LMT</dt>
+<dd>Landmark Tours</dd>
+<dl>
 
 # P
 
@@ -51,7 +63,7 @@
 <dt>Reservations Web Site</td>
 <dd>TourTools® Online Reservations Web Site</dd>
 <dt>RPO</dt>
-<dd>Reservation Price Option</dd>
+<dt>Reservation Price Option</dt>
 <dd>A join record created between a Booking record and a Price Option record.</dd>
 </dl>
 
@@ -69,6 +81,9 @@
 # T
 
 <dl>
+<dt>TourMaster</dt>
+<dt>TM</dt>
+<dd>The Tour record module of the TourTools® FileMaker Solution</dd>
 <dt>TourTools® Online Reservations Web Site</dt>
 <dd>A web site that connects to the TourTools® FileMaker Solution that sells product, collects payments, and generates online reports.</dd>
 <dt>Triple<dt>
