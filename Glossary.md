@@ -40,8 +40,7 @@
 <dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Staff Group Leader Portal on the Res Site.</dd>
 </dl>
 
-#H
-
+# H
 <dl>
 <dt>HET</dt>
 <dd>Hemisphere Educational Travel</dd>
