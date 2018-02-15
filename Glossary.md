@@ -2,7 +2,16 @@
 <dl>
 <dt>ACT</dt>
 <dd>American Christian Tours</dd>
+<dt>AST</dt>
+<dd>Adventure Student Travel</dd>
 <dl>
+
+# C
+<dl>
+<dt>Cancel</dt>
+<dt>CXL</dt>
+<dd>To cancel a booking indicates that it is no longer active.</dd>
+</dl>
 
 # D
 <dl>
