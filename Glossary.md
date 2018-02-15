@@ -4,7 +4,7 @@
 <dd>American Christian Tours</dd>
 <dt>Adult</dt>
 <dt>ADU</dt>
-<dd>Adult passenger, older than a certain age, depending on the client.</dd>
+<dd>Adult passenger, older than a certain age, which varies depending on the client.</dd>
 <dt>AST</dt>
 <dd>Adventure Student Travel</dd>
 <dl>
