@@ -90,6 +90,8 @@
 <dt>TRP</dt>
 <dt>T</dt>
 <dd>Triple occupancy accommodation for 3 passengers</dd>
+<dt>TT</dt>
+<dd>TourTools®</dd>
 <dt>TTV2</dt>
 <dd>TourTools® Version 2</dd>
 <dd>A FileMaker solution that was converted from FileMaker 6 to FileMaker 7, and usually consists of a large number of single-table database files.</dd>
