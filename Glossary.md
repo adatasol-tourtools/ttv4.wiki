@@ -1,5 +1,7 @@
 # A
 <dl>
+<dt>ACH</dt>
+<dd>Automatic Clearing House. An electronic financial network typically used to process checks online.</dd>
 <dt>ACT</dt>
 <dd>American Christian Tours</dd>
 <dt>ADU</dt>
