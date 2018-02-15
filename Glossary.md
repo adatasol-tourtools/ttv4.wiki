@@ -6,6 +6,14 @@
 <dd>Adventure Student Travel</dd>
 <dl>
 
+# B
+<dl>
+<dt>Booking</dt>
+<dt>Res</dt>
+<dt>Reservation</dt>
+<dd>A reservation for a Tour, belonging to a Client, which has one or more <abbr title="Reservation Price Options">RPOs</abbr>, Passengers, and Payments.</dd>
+</dl>
+
 # C
 <dl>
 <dt>Cancel</dt>
@@ -46,6 +54,9 @@
 <dt>Pack</dt>
 <dt>PKG</dt>
 <dd>A collection of Vendor Elements bundled together, with one or more Price Options, which belongs to a Tour.</dd>
+<dt>Passenger</dt>
+<dt>PAX</dt>
+<dd>A member of a Booking who is traveling on the Tour.</dd>
 <dt>Price Option</dt>
 <dt>Price Opt</dt>
 <dt>PO</dt>
