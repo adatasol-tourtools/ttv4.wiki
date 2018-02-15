@@ -95,6 +95,8 @@
 <dt>Passenger</dt>
 <dt>PAX</dt>
 <dd>A member of a Booking who is traveling on the Tour.</dd>
+<dt>Policy Cody</dt>
+<dd>Insurance Policy Code, used to identify premiums in the Insurance table that belong to the same Insurance Policy.</dd>
 <dt>Price Option</dt>
 <dt>Price Opt</dt>
 <dt>PO</dt>
