@@ -19,6 +19,8 @@
 
 # C
 <dl>
+<dt>Cancellation Protection</dt>
+<dd>See Protection.</dd>
 <dt>CXL</dt>
 <dd>Cancel or Cancellation.</dd>
 <dd>A canceled booking or passenger.</dd>
@@ -42,6 +44,13 @@
 <dt>Educational Program Leader</dt>
 <dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to Staff Group Leaders.</dd>
 <dd>A term used by <abbr title="American Christian Tours">ACT</abbr> to refer to the Staff Group Leader Portal on the Res Site.</dd>
+</dl>
+
+# G
+
+<dl>
+<dt>Guest Protection</dt>
+<dd>See Protection.</dd>
 </dl>
 
 # H
@@ -92,8 +101,6 @@
 <dt>Pack Price</dt>
 <dd>A pricing option with a specific type, such as Single, Double, Triple, Quad, that belongs to a Package.</dd>
 <dt>Protection</dt>
-<dt>Guest Protection</dt>
-<dt>Cancellation Protection</dt>
 <dd>A travel cancellation refund policy, sold as an add-on to a booking, that cannot be called travel insurance for legal reasons, usually because it has not been underwritten by an actual insurance company and is being offered directly by the company selling the tour.</dd>
 </dl>
 
