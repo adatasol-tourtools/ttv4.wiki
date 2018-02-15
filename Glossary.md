@@ -30,6 +30,9 @@
 <dd>TourTools® Online Reservations Web Site</dd>
 <dt>Reservations Web Site</td>
 <dd>TourTools® Online Reservations Web Site</dd>
+<dt>RPO</dt>
+<dd>Reservation Price Option</dd>
+<dd>A join record created between a Booking record and a Price Option record.</dd>
 </dl>
 
 # S
