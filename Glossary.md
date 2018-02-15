@@ -48,6 +48,8 @@
 <dd>(<abbr title="American Christian Tours">ACT</abbr>) Staff Group Leader Portal on the Res Site.</dd>
 <dt>EPL</dt>
 <dd>(<abbr title="American Christian Tours">ACT</abbr>) Educational Program Leader</dd>
+<dt>E-Ticketing System</dt>
+<dd>(<abbr title="US Tours">UST</abbr>) Res Site</dd>
 </dl>
 
 # G
