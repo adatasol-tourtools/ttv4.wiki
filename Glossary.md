@@ -27,6 +27,8 @@
 
 # D
 <dl>
+<dt>Direct Entry Option</dt>
+<dd>An <abbr title="Reservation Price Option">RPO</abbr> record that links to a Booking record, but does not link to a Price Option record. Used to add additional costs and fees to a Booking without creating additional Packages.</dd>
 <dt>Double<dt>
 <dt>DBL</dt>
 <dt>D</dt>
@@ -76,9 +78,10 @@
 <dl>
 <dt>OPT</dt>
 <dd>Option</dd>
+<dd>Optional Price Option</dd>
 <dt>Option</dt>
 <dd>Optional Package</dd>
-<dd>Optional Price Option</dd>
+<dd>Direct Entry Option</dd>
 <dt>Optional Package</dt>
 <dd>An add-on to a Booking.</dd>
 <dt>Optional Price Option</dt>
@@ -157,6 +160,8 @@
 <dd>Triple</dd>
 <dt>TM</dt>
 <dd>TourMaster</dd>
+<dt>Tour Option</dt>
+<dd>See Direct Entry Option</dd>
 <dt>TourMaster</dt>
 <dd>The Tour record module of the TourTools® FileMaker Solution</dd>
 <dt>TourTools® Online Reservations Web Site</dt>
