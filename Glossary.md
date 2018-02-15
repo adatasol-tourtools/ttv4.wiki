@@ -86,19 +86,23 @@
 # P
 
 <dl>
-<dt>Package</dt>
 <dt>Pack</dt>
-<dt>PKG</dt>
+<dd>Package</dd>
+<dt>Pack Price</dt>
+<dd>See Price Option.</dd>
+<dt>Package</dt>
 <dd>A collection of Vendor Elements bundled together, with one or more Price Options, which belongs to a Tour.</dd>
 <dt>Passenger</dt>
 <dt>PAX</dt>
 <dd>A member of a Booking who is traveling on the Tour.</dd>
+<dt>PKG</dt>
+<dd>Package</dd>
+<dt>PO</dt>
+<dd>Price Option</dd>
 <dt>Policy Cody</dt>
 <dd>Insurance Policy Code, used to identify premiums in the Insurance table that belong to the same Insurance Policy.</dd>
-<dt>Price Option</dt>
 <dt>Price Opt</dt>
-<dt>PO</dt>
-<dt>Pack Price</dt>
+<dt>Price Option</dt>
 <dd>A pricing option with a specific type, such as Single, Double, Triple, Quad, that belongs to a Package.</dd>
 <dt>Protection</dt>
 <dd>A travel cancellation refund policy, sold as an add-on to a booking, that cannot be called travel insurance for legal reasons, usually because it has not been underwritten by an actual insurance company and is being offered directly by the company selling the tour.</dd>
