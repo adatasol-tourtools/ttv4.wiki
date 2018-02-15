@@ -14,6 +14,8 @@
 # S
 
 <dl>
+<dt>SDTQ<dt>
+<dd>Single, Double, Triple, Quad Occupancy</dd>
 <dt>Single, <abbr title="Single">S</abbr>, <abbr title="Single">SNG</abbr><dt>
 <dd>Single Occupancy Room for 1 Passenger</dd>
 </dl>
