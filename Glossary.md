@@ -109,8 +109,9 @@
 # Q
 
 <dl>
-<dt>Quad<dt>
 <dt>Q</dt>
+<dd>Quad</dd>
+<dt>Quad<dt>
 <dd>Quadruple occupancy accommodation for 4 passengers</dd>
 </dl>
 
