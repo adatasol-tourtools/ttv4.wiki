@@ -118,37 +118,43 @@
 # R
 
 <dl>
+<dt>Reservation Price Option</dt>
+<dd>A join record created between a Booking record and a Price Option record.</dd>
 <dt>Res Site</dt>
 <dt>Reservations Web Site</td>
 <dd>TourTools® Online Reservations Web Site</dd>
 <dt>RPO</dt>
-<dt>Reservation Price Option</dt>
-<dd>A join record created between a Booking record and a Price Option record.</dd>
+<dd>Reservation Price Option</dd>
 </dl>
 
 # S
 
 <dl>
+<dt>S</dt>
+<dd>Single</dd>
 <dt>SDTQ<dt>
 <dd>Single, Double, Triple, Quad Occupancy</dd>
 <dt>Single<dt>
-<dt>SNG</dt>
-<dt>S</dt>
 <dd>Single occupancy accommodation for 1 passenger</dd>
+<dt>SNG</dt>
+<dd>Single</dd>
 </dl>
 
 # T
 
 <dl>
-<dt>TourMaster</dt>
+<dt>T</dt>
+<dd>Triple</dd>
 <dt>TM</dt>
+<dd>TourMaster</dd>
+<dt>TourMaster</dt>
 <dd>The Tour record module of the TourTools® FileMaker Solution</dd>
 <dt>TourTools® Online Reservations Web Site</dt>
 <dd>A web site that connects to the TourTools® FileMaker Solution that sells product, collects payments, and generates online reports.</dd>
 <dt>Triple<dt>
-<dt>TRP</dt>
-<dt>T</dt>
 <dd>Triple occupancy accommodation for 3 passengers</dd>
+<dt>TRP</dt>
+<dd>Triple</dd>
 <dt>TT</dt>
 <dd>TourTools®</dd>
 <dt>TTV2</dt>
