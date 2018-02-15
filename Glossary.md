@@ -15,9 +15,9 @@
 
 <dl>
 <dt>Res Site</dt>
-<dd>TourTools ® Online Reservations Web Site</dd>
+<dd>TourTools® Online Reservations Web Site</dd>
 <dt>Reservations Web Site</td>
-<dd>TourTools ® Online Reservations Web Site</dd>
+<dd>TourTools® Online Reservations Web Site</dd>
 </dl>
 
 # S
@@ -33,7 +33,7 @@
 
 <dl>
 <dt>TourTools® Online Reservations Web Site</dt>
-<dd>A web site that connects to the TourTools ® FileMaker Solution that sells product, collects payments, and generates online reports.</dd>
+<dd>A web site that connects to the TourTools® FileMaker Solution that sells product, collects payments, and generates online reports.</dd>
 <dt>Triple, <abbr title="Triple">T</abbr>, <abbr title="Triple">TRP</abbr><dt>
 <dd>Triple Occupancy Room for 3 Passengers</dd>
 <dt>TTV2</dt>
