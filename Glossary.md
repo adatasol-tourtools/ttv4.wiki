@@ -77,8 +77,8 @@
 
 # I
 <dl>
-<dt>Insurance</dt>
 <dt>INS</dt>
+<dt>Insurance</dt>
 <dd>Travel Insurance Cancellation Refund Policy, sold as an add-on to bookings, and underwritten by an independent insurance company. See also Protection.</dd>
 </dl>
 
@@ -94,10 +94,10 @@
 <dl>
 <dt>OPT</dt>
 <dd>Option</dd>
-<dd>Optional Price Option</dd>
 <dt>Option</dt>
-<dd>Optional Package</dd>
-<dd>Direct Entry Option</dd>
+<dd>See Direct Entry Option</dd>
+<dd>See Optional Package</dd>
+<dd>See Optional Price Option</dd>
 <dt>Optional Package</dt>
 <dd>An add-on to a Booking.</dd>
 <dt>Optional Price Option</dt>
