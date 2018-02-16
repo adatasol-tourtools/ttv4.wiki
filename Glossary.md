@@ -79,7 +79,8 @@
 <dl>
 <dt>INS</dt>
 <dt>Insurance</dt>
-<dd>Travel Insurance Cancellation Refund Policy, sold as an add-on to bookings, and underwritten by an independent insurance company. See also Protection.</dd>
+<dd>Travel Insurance Cancellation Refund Policy, sold as an add-on to bookings, and underwritten by an independent insurance company.</dd>
+<dd>See also Protection.</dd>
 </dl>
 
 # L
