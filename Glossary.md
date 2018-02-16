@@ -31,8 +31,8 @@
 <dd>Head of a sports team, usually a group leader or trip organizer.</dd>
 <dt>CXL</dt>
 <dd>Cancel or Cancellation.</dd>
-<dd>A canceled booking or passenger.</dd>
-<dd>A Cancellation Protection package.</dd>
+<dd>May refer to a canceled booking or passenger.</dd>
+<dd>See also Cancellation Protection.</dd>
 </dl>
 
 # D
