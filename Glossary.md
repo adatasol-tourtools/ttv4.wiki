@@ -14,10 +14,15 @@
 # B
 <dl>
 <dt>B</dt>
+<dd>See Booking</dd>
 <dt>BK</dt>
-<dd>Booking</dd>
+<dd>See Booking</dd>
+<dt>BL</dt>
+<dd>See Booking Link</dd>
 <dt>Booking</dt>
 <dd>A reservation for a Tour, belonging to a Client, which has one or more <abbr title="Reservation Price Options">RPOs</abbr>, Passengers, and Payments.</dd>
+<dt>Booking Link</dt>
+<dd>Refers to the link created between a GL/GL Master Booking Record and a PAX/GL Child Booking Record.</dd>
 <dt>Bun In Oven</dt>
 <dd>Pregnant</dd>
 </dl>
@@ -44,6 +49,11 @@
 <dd>An <abbr title="Reservation Price Option">RPO</abbr> record that links to a Booking record, but does not link to a Price Option record. Used to add additional costs and fees to a Booking without creating additional Packages.</dd>
 <dt>DO</dt>
 <dd>Direct Entry Option</dd>
+<dt>DON</dt>
+<dd>See Donation</dd>
+<dt>Donation</dt>
+<dd>An amount paid by a Passenger to be donated to charity.</dd>
+<dd>A payment made to a Group Tour, which offsets the cost of the Tour and effectively reduces the cost for each Passenger.</dd>
 <dt>Double<dt>
 <dd>Double occupancy accommodation for 2 passengers</dd>
 </dl>
@@ -65,6 +75,9 @@
 # G
 
 <dl>
+<dt>GL/GL Booking Record</dt>
+<dd>A Booking with a GL Reservation Type and a GL Invoice Type.</dd>
+<dd>A Parent Booking record under which child PAX/GL Booking Records are linked for the purposes of invoicing and reporting.</dd>
 <dt>Guest Protection</dt>
 <dd>See Protection.</dd>
 </dl>
@@ -81,6 +94,11 @@
 <dt>Insurance</dt>
 <dd>Travel Insurance Cancellation Refund Policy, sold as an add-on to bookings, and underwritten by an independent insurance company.</dd>
 <dd>See also Protection.</dd>
+<dt>Inv Type</dt>
+<dd>See Invoice Type</dd>
+<dt>Invoice Type</dt>
+<dd>A Booking record can have either a PAX Invoice Type, indicating that the Booking will be invoiced as an individual, standalone Booking, or a GL Invoice Type, indicating that the Booking will be invoiced as part of a Group.</dd>
+<dd>See PAX/PAX, PAX/GL, and GL/GL</dd>
 </dl>
 
 # L
@@ -117,6 +135,13 @@
 <dt>Passenger</dt>
 <dt>PAX</dt>
 <dd>A member of a Booking who is traveling on the Tour.</dd>
+<dt>PAX/PAX Booking Record</dt>
+<dd>A Booking record with a PAX Reservation Type and a PAX Invoice Type.</dd>
+<dd>A standalone booking that is not part of a Group.</dd>
+<dt>PAX/GL Booking Record</dt>
+<dd>A Booking record with a PAX Reservation Type and a GL Invoice Type.</dd>
+<dd>A Child Booking Record that belongs to a Parent GL/GL Booking Record.</dd>
+<dd>A Booking record that is part of a Group.</dd>
 <dt>PG</dt>
 <dd>Per Group</dd>
 <dt>PKG</dt>
@@ -160,14 +185,20 @@
 <dd>The Reservation Module of TourTools®, which manages Booking, Passenger, and <abbr title="Reservation Price Option">RPO</abbr> records.</dd>
 <dt>Res Agent</dt>
 <dd>Reservation Agent</dd>
+<dt>Res Site</dt>
+<dd>See Reservations Web Site</dd>
+<dt>Res Type</dt>
+<dd>See Reservation Type</dd>
 <dt>Reservation</dt>
 <dd>See Booking</dd>
 <dt>Reservation Agent</dt>
 <dd>Staff member responsible for reservations for a particular Tour.</dd>
 <dt>Reservation Price Option</dt>
 <dd>A join record created between a Booking record and a Price Option record.</dd>
-<dt>Res Site</dt>
-<dt>Reservations Web Site</td>
+<dt>Reservation Type</dt>
+<dd>A Booking has either a PAX Reservation Type, indicating that it is a standard Passenger Booking, or a GL Reservation Type, indicating that it is a special Parent Group Booking record under which all Child Group Booking records are linked.</dd>
+<dd>See PAX/PAX, PAX/GL, and GL/GL</dd>
+<dt>Reservations Web Site</dt>
 <dd>TourTools® Online Reservations Web Site</dd>
 <dt>RPO</dt>
 <dd>Reservation Price Option</dd>
