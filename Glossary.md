@@ -75,7 +75,8 @@
 <dt>EPL</dt>
 <dd>(<abbr title="American Christian Tours">ACT</abbr>) Educational Program Leader</dd>
 <dt>Exp</dt>
-<dd>See Expense</dd>
+<dd>Expiration</dd>
+<dd>See also Expense</dd>
 <dt>Expense</dt>
 <dd>Expenses incurred from utilizing Vendor Services.</dd>
 <dt>E-Ticketing System</dt>
