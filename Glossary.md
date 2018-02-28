@@ -246,6 +246,11 @@
 <dd>The Tour record module of the TourTools® FileMaker Solution</dd>
 <dt>TourTools® Online Reservations Web Site</dt>
 <dd>A web site that connects to the TourTools® FileMaker Solution that sells product, collects payments, and generates online reports.</dd>
+<dt>Trans</dt>
+<dd>See Transaction</dd>
+<dt>Transaction<dt>
+<dd>A Revenue Transaction, either a Payment or a Credit.</dd>
+<dd>A Booking record identifier.</dd>
 <dt>T.R.I.P.</dt>
 <dd>(<abbr title="Witte Travel & Tours">WTT</abbr>) Travel Reservation Information Portal</dd>
 <dd>(<abbr title="Witte Travel & Tours">WTT</abbr>) Res Site</dd>
@@ -253,6 +258,8 @@
 <dd>Triple occupancy accommodation for 3 passengers</dd>
 <dt>TRP</dt>
 <dd>Triple</dd>
+<dt>TRX</dt>
+<dd>See Transaction</dd>
 <dt>TT</dt>
 <dd>TourTools®</dd>
 <dt>TTV2</dt>
