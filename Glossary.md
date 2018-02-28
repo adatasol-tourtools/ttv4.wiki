@@ -4,6 +4,8 @@
 <dd>Automatic Clearing House. An electronic financial network typically used to process checks online.</dd>
 <dt>ACT</dt>
 <dd>American Christian Tours</dd>
+<dt>ADJ</dt>
+<dd>Adjust or Adjustment</dd>
 <dt>ADU</dt>
 <dt>Adult</dt>
 <dd>Adult passenger, older than a certain age, which varies depending on the client.</dd>
@@ -31,6 +33,10 @@
 <dl>
 <dt>Cancellation Protection</dt>
 <dd>See Protection.</dd>
+<dt>CLI</dt>
+<dd>See Client</dd>
+<dt>Client</dt>
+<dd>Refers to a Contact records created for Group Leaders, Organizers, Travel Agents, or Booking Contacts. A Contact for a Booking may not be a Passenger on the Booking. An example of this is if a Travel Agent makes a Booking for someone else, or a Parent makes a Booking for their Child.</dd>
 <dt>Coach</dt>
 <dd>Bus</dd>
 <dd>Head of a sports team, usually a group leader or trip organizer.</dd>
@@ -68,6 +74,10 @@
 <dd>(<abbr title="American Christian Tours">ACT</abbr>) Staff Group Leader Portal on the Res Site.</dd>
 <dt>EPL</dt>
 <dd>(<abbr title="American Christian Tours">ACT</abbr>) Educational Program Leader</dd>
+<dt>Exp</dt>
+<dd>See Expense</dd>
+<dt>Expense</dt>
+<dd>Expenses incurred from utilizing Vendor Services.</dd>
 <dt>E-Ticketing System</dt>
 <dd>(<abbr title="US Tours">UST</abbr>) Res Site</dd>
 </dl>
@@ -200,6 +210,10 @@
 <dd>See PAX/PAX, PAX/GL, and GL/GL</dd>
 <dt>Reservations Web Site</dt>
 <dd>TourTools® Online Reservations Web Site</dd>
+<dt>Rev</dt>
+<dd>See Revenue</dd>
+<dt>Revenue</dt>
+<dd>Income that is received from Bookings.</dd>
 <dt>RPO</dt>
 <dd>Reservation Price Option</dd>
 </dl>
