@@ -11,6 +11,8 @@
 <dd>Adult passenger, older than a certain age, which varies depending on the client.</dd>
 <dt>AST</dt>
 <dd>Adventure Student Travel</dd>
+<dt>AVS</dt>
+<dd>Address Verification Service. Verifies that the Street Address and Postal Code of the submitted Billing Address matches the Billing Address on file for the Credit Card.</dd>
 <dl>
 
 # B
@@ -184,6 +186,8 @@
 <dl>
 <dt>Q</dt>
 <dd>Quad</dd>
+<dt>QB</dt>
+<dd>QuickBooks</dd>
 <dt>Quad<dt>
 <dd>Quadruple occupancy accommodation for 4 passengers</dd>
 </dl>
@@ -263,12 +267,16 @@
 <dd>See Transaction</dd>
 <dt>TT</dt>
 <dd>TourTools®</dd>
+<dt>TTQB</dt>
+<dd>TourTools® QuickBooks</dd>
 <dt>TTV2</dt>
 <dt>TourTools® Version 2</dt>
 <dd>A FileMaker solution that was converted from FileMaker 6 to FileMaker 7, and usually consists of a large number of single-table database files.</dd>
 <dt>TTV3</dt>
 <dt>TourTools® Version 3</dt>
 <dd>A FileMaker solution that has consolidated tables into between 9 and 15 files, usually including TTV3_System, TTV3_TM, TTV3_Client, TTV3_Res, TTV3_Ops, TTV3_Product, TTV3_Web, TTV3_Vendor, TTV3_Finance, TTV3_Docs, and TTV3_QB.</dd>
+<dt>TUC</dt>
+<dd>The Upper Class</dd>
 </dl>
 
 # W
